@@ -1,0 +1,11 @@
+{
+  "name": "assignment-6-node-server",
+  "version": "1.0.0",
+  "description": "A simple Node.js static server with clean routing and page styling.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Assignment 6",
+  "license": "MIT"
+}
